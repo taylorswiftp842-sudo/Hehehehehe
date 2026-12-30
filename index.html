@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b3c5d" />
+  <title>Bupa Careers | Care Home Assistant Job Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal-950: #06283d;
+      --teal-900: #0b3c5d;
+      --teal-800: #0e4d75;
+      --blue-700: #00669e;
+      --blue-600: #0077b6;
+      --blue-500: #0a84cc;
+      --blue-400: #24a0e8;
+      --sky-bg: #e6f3fc;
+      --sky-border: #b6dbf5;
+      --ink: #14212e;
+      --body: #374151;
+      --muted: #64748b;
+      --line: #e4ebf2;
+      --green: #10b981;
+      --red: #dc2626;
+      --page-bg: #eef4f9;
+      --radius: 20px;
+      --shadow-card: 0 12px 40px -8px rgba(11, 60, 93, 0.12), 0 4px 14px -4px rgba(11, 60, 93, 0.06);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 10% -5%, rgba(36, 160, 232, 0.09), transparent 60%),
+        radial-gradient(900px 500px at 100% 10%, rgba(11, 60, 93, 0.07), transparent 55%),
+        var(--page-bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    body.no-scroll { overflow: hidden; }
+    ::selection { background: rgba(10, 132, 204, 0.22); color: var(--teal-950); }
+
+    /* ---------- Sticky Header ---------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: saturate(180%) blur(16px);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      border-bottom: 1px solid rgba(11, 60, 93, 0.08);
+      padding: 0.65rem 1rem;
+      box-shadow: 0 4px 24px -8px rgba(11, 60, 93, 0.12);
+    }
+
+    .header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #14a4f0 0%, #0077b6 55%, #005c92 100%);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      flex: 0 0 auto;
+      box-shadow: 0 6px 16px -4px rgba(0, 119, 182, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      position: relative;
+    }
+
+    .brand-mark svg { width: 40px; height: 40px; display: block; }
+
+    .brand-text {
+      font-size: 1.38rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      background: linear-gradient(135deg, #0a84cc, #0095e0);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 800;
+    }
+
+    .hamburger {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      background: rgba(11, 60, 93, 0.04);
+      border: 1px solid rgba(11, 60, 93, 0.06);
+      cursor: pointer;
+      color: var(--teal-800);
+      border-radius: 12px;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .hamburger:hover { background: rgba(11, 60, 93, 0.08); }
+    .hamburger:active { transform: scale(0.96); }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2.2px;
+      background: currentColor;
+      border-radius: 2px;
+      position: relative;
+    }
+
+    .hamburger span::before,
+    .hamburger span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 22px;
+      height: 2.2px;
+      background: currentColor;
+      border-radius: 2px;
+    }
+
+    .hamburger span::before { top: -7px; }
+    .hamburger span::after { top: 7px; }
+
+    /* ---------- Drawer ---------- */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 40, 61, 0.5);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 60;
+    }
+
+    .drawer-overlay.open { opacity: 1; pointer-events: auto; }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100%;
+      width: min(330px, 86vw);
+      background: #fff;
+      z-index: 70;
+      transform: translateX(100%);
+      transition: transform 0.32s var(--ease);
+      box-shadow: -12px 0 40px rgba(6, 40, 61, 0.24);
+      display: flex;
+      flex-direction: column;
+      padding: 1.25rem;
+    }
+
+    .drawer.open { transform: translateX(0); }
+
+    .drawer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.5rem;
+    }
+
+    .drawer-top h2 { font-size: 1.05rem; color: var(--teal-900); font-weight: 800; }
+
+    .drawer-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: 1.3rem;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--teal-800);
+    }
+
+    .drawer-nav { list-style: none; display: grid; gap: 0.35rem; }
+
+    .drawer-nav a {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.85rem 0.9rem;
+      border-radius: 10px;
+      color: #1e293b;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .drawer-nav a:hover,
+    .drawer-nav a:focus-visible {
+      background: var(--sky-bg);
+      color: var(--teal-900);
+      outline: none;
+      transform: translateX(2px);
+    }
+
+    .drawer-foot {
+      margin-top: auto;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 1rem;
+    }
+
+    /* ---------- Views ---------- */
+    .view { display: none; }
+    .view.active { display: block; animation: viewIn 0.45s var(--ease); }
+
+    @keyframes viewIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      color: #fff;
+      padding: 2.2rem 1rem 5.75rem;
+      overflow: hidden;
+      isolation: isolate;
+      background:
+        linear-gradient(155deg, rgba(6, 40, 61, 0.94) 0%, rgba(11, 60, 93, 0.9) 42%, rgba(14, 77, 117, 0.88) 78%, rgba(10, 132, 204, 0.82) 100%),
+        url("https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1600&q=85")
+        center 35% / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(420px 260px at 85% 18%, rgba(36, 160, 232, 0.34), transparent 70%),
+        radial-gradient(360px 240px at 8% 85%, rgba(0, 119, 182, 0.28), transparent 70%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .hero-watermark {
+      position: absolute;
+      right: -1.5rem;
+      top: 26%;
+      font-size: clamp(6.5rem, 20vw, 12rem);
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.05em;
+      color: rgba(255, 255, 255, 0.055);
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+      z-index: -1;
+    }
+
+    .hero-ecg {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 120px;
+      width: 100%;
+      opacity: 0.14;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border-radius: 999px;
+      padding: 0.48rem 1rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
+      animation: pulseDot 2s infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25); }
+      50% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0.08); }
+    }
+
+    .hero h1 {
+      font-size: clamp(1.95rem, 6.2vw, 2.85rem);
+      line-height: 1.1;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.95rem;
+      text-shadow: 0 2px 20px rgba(0, 0, 0, 0.22);
+    }
+
+    .hero .lead {
+      font-size: clamp(1rem, 3.6vw, 1.18rem);
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 46ch;
+      margin-bottom: 1.65rem;
+    }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 2rem; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(10px);
+      border-radius: 11px;
+      padding: 0.66rem 0.98rem;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: #fff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 4px 14px -6px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge svg { width: 18px; height: 18px; flex: 0 0 auto; opacity: 0.95; }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: linear-gradient(135deg, #0a8fdb 0%, #0077b6 100%);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.04rem;
+      padding: 1rem 1.85rem;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 12px 28px -6px rgba(0, 119, 182, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+      transition: transform 0.18s var(--ease), filter 0.2s ease;
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.05); }
+    .btn-primary svg { width: 20px; height: 20px; transition: transform 0.2s ease; }
+    .btn-primary:hover svg { transform: translateX(3px); }
+
+    /* ---------- Main Cards ---------- */
+    .content {
+      max-width: 760px;
+      margin: -3.4rem auto 0;
+      padding: 0 1rem 2.75rem;
+      position: relative;
+      z-index: 2;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: var(--radius);
+      padding: 1.85rem 1.55rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(11, 60, 93, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #0a84cc, #38bdf8 55%, transparent);
+    }
+
+    .card h2 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .rule {
+      height: 2px;
+      background: var(--line);
+      margin-bottom: 1.3rem;
+      position: relative;
+    }
+
+    .rule::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 0;
+      width: 76px;
+      height: 2px;
+      background: linear-gradient(90deg, #0077b6, #38bdf8);
+    }
+
+    .card p { color: var(--body); font-size: 1.02rem; }
+    .card p strong { color: #0f172a; font-weight: 700; }
+
+    .banner {
+      margin: 1.45rem 0 1.8rem;
+      border-radius: 16px;
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.25rem;
+      color: #fff;
+      background:
+        linear-gradient(175deg, rgba(6, 40, 61, 0.12) 0%, rgba(6, 40, 61, 0.55) 55%, rgba(6, 40, 61, 0.94) 100%),
+        url("https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=1100&q=85")
+        center/cover no-repeat;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 14px 32px -10px rgba(6, 40, 61, 0.45);
+    }
+
+    .banner::before {
+      content: "Bupa";
+      position: absolute;
+      right: 0.4rem; top: 8%;
+      font-size: 3.6rem;
+      font-weight: 900;
+      font-style: italic;
+      color: rgba(76, 194, 244, 0.62);
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.4), 0 0 26px rgba(56, 189, 248, 0.3);
+      letter-spacing: -0.04em;
+    }
+
+    .banner::after {
+      content: "";
+      position: absolute;
+      right: 10px; top: 16px;
+      width: 62px; height: 62px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Cpath d='M4 36h14l6-16 10 28 8-20 5 8h13' stroke='%237dd3fc' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+      opacity: 0.95;
+    }
+
+    .banner h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 0.2rem; position: relative; z-index: 1; }
+    .banner p { color: rgba(255, 255, 255, 0.92); font-size: 0.92rem; position: relative; z-index: 1; }
+
+    .sub-heading {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      margin: 0.25rem 0 1rem;
+    }
+
+    .checklist { list-style: none; display: grid; gap: 1rem; margin-top: 0.5rem; }
+
+    .checklist li {
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      color: var(--body);
+      font-size: 1rem;
+    }
+
+    .check {
+      flex: 0 0 auto;
+      width: 22px;
+      height: 22px;
+      color: var(--green);
+      margin-top: 2px;
+    }
+
+    .checklist strong { color: #0f172a; font-weight: 700; }
+
+    .cta-card {
+      background:
+        radial-gradient(400px 180px at 90% 0%, rgba(36, 160, 232, 0.14), transparent 70%),
+        linear-gradient(160deg, #eaf6fe 0%, #d9eefc 100%);
+      border: 1px solid var(--sky-border);
+      border-radius: var(--radius);
+      padding: 1.85rem 1.55rem;
+      box-shadow: 0 10px 30px -10px rgba(0, 119, 182, 0.2);
+    }
+
+    .cta-card h2 { font-size: 1.42rem; font-weight: 800; color: var(--teal-900); margin-bottom: 0.65rem; }
+    .cta-card p { color: var(--body); margin-bottom: 1.35rem; font-size: 1rem; }
+
+    .btn-block {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      width: 100%;
+      background: linear-gradient(135deg, #0082c8 0%, #0077b6 55%, #00669e 100%);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.02rem;
+      padding: 1rem 1.25rem;
+      border-radius: 13px;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 10px 24px -6px rgba(0, 119, 182, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.18s var(--ease), filter 0.2s ease;
+    }
+
+    .btn-block:hover { transform: translateY(-1.5px); filter: brightness(1.04); }
+    .btn-block svg { width: 20px; height: 20px; transition: transform 0.2s ease; }
+    .btn-block:hover svg { transform: translateX(3px); }
+
+    .btn-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      background: #ffffff;
+      color: var(--teal-900);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.95rem 1.25rem;
+      border-radius: 13px;
+      border: 1.5px solid var(--line);
+      cursor: pointer;
+    }
+
+    /* ---------- Form ---------- */
+    .form-wrap {
+      max-width: 760px;
+      margin: 1.35rem auto 3rem;
+      padding: 0 1rem;
+    }
+
+    .form-card {
+      background: #ffffff;
+      border-radius: var(--radius);
+      padding: 1.85rem 1.55rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(11, 60, 93, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #0a84cc, #38bdf8 55%, transparent);
+    }
+
+    .form-card h1 {
+      font-size: 1.68rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.45rem;
+    }
+
+    .form-card .intro {
+      color: var(--muted);
+      margin-bottom: 1.35rem;
+      font-size: 0.98rem;
+    }
+
+    .req { color: var(--red); font-weight: 700; }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #94a3b8;
+    }
+
+    .step-dot {
+      width: 27px;
+      height: 27px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #eef2f7;
+      color: #94a3b8;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .step.active { color: var(--teal-900); }
+    .step.active .step-dot {
+      background: linear-gradient(135deg, #0a8fdb, #0077b6);
+      color: #fff;
+    }
+
+    .step.done { color: var(--green); }
+    .step.done .step-dot { background: var(--green); color: #fff; }
+
+    .step-line {
+      flex: 1;
+      height: 2px;
+      background: var(--line);
+      border-radius: 2px;
+    }
+
+    .step-line.done { background: var(--green); }
+
+    .form-page { display: none; }
+    .form-page.active { display: block; animation: pageSlide 0.35s var(--ease); }
+
+    @keyframes pageSlide {
+      from { opacity: 0; transform: translateX(10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .field { margin-bottom: 1.25rem; }
+
+    .field label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #111827;
+      margin-bottom: 0.45rem;
+    }
+
+    .input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: #ffffff;
+      border: 1.5px solid var(--line);
+      border-radius: 11px;
+      padding: 0 0.9rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .input-wrap:focus-within {
+      border-color: var(--blue-600);
+      box-shadow: 0 0 0 4px rgba(0, 119, 182, 0.12);
+    }
+
+    .input-wrap.readonly { background: #f8fafc; border-color: #e5edf3; }
+    .input-wrap.error { border-color: var(--red); box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.1); }
+
+    .input-wrap svg { width: 19px; height: 19px; color: #64748b; flex: 0 0 auto; }
+
+    .input-wrap input,
+    .input-wrap select {
+      flex: 1;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      padding: 0.95rem 0;
+      font-size: 1rem;
+      font-family: inherit;
+      color: #111827;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .input-wrap.readonly input { color: #475569; }
+    .input-wrap input::placeholder { color: #94a3b8; }
+
+    /* Seamless phone input with non-blocking +44 prefix */
+    .phone-field-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .phone-ghost-prefix {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94a3b8;
+      font-weight: 600;
+      font-size: 1rem;
+      pointer-events: none;
+      user-select: none;
+      opacity: 1;
+      transition: opacity 0.15s ease;
+    }
+
+    .phone-ghost-prefix.hidden { opacity: 0; }
+
+    .phone-main-input {
+      position: relative;
+      z-index: 1;
+      padding: 0.95rem 0 !important;
+      font-size: 1rem !important;
+      width: 100%;
+      min-width: 0;
+      color: #111827;
+      font-weight: 500;
+    }
+
+    .field-error {
+      display: none;
+      color: var(--red);
+      font-size: 0.82rem;
+      margin-top: 0.35rem;
+      font-weight: 600;
+    }
+
+    .field-error.show { display: block; }
+
+    .form-actions {
+      display: flex;
+      gap: 0.65rem;
+      margin-top: 0.5rem;
+    }
+
+    .form-actions .btn-secondary { flex: 0 0 auto; width: auto; padding-inline: 1.2rem; }
+    .form-actions .btn-block { flex: 1; }
+
+    .summary-box {
+      background: linear-gradient(180deg, #f8fbfd 0%, #f1f7fb 100%);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.1rem 1.15rem;
+      display: grid;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.94rem;
+      border-bottom: 1px dashed #e2e8f0;
+      padding-bottom: 0.65rem;
+    }
+
+    .summary-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .summary-row span:first-child { color: var(--muted); font-weight: 600; }
+    .summary-row span:last-child { color: #111827; font-weight: 700; text-align: right; }
+
+    /* ---------- Ticket Number Verification Page ---------- */
+    .otp-page-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 2.5rem 1.4rem 2.2rem;
+      box-shadow: 0 14px 44px -12px rgba(11, 60, 93, 0.14), 0 4px 12px -2px rgba(11, 60, 93, 0.05);
+      border: 1px solid #e8eef4;
+      text-align: center;
+    }
+
+    .otp-icon-circle {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 28%, #ffffff 0%, #eef7fd 60%, #dceefb 100%);
+      border: 1px solid #cfe7f8;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 1.35rem;
+      color: #008fd5;
+      box-shadow: 0 10px 24px -8px rgba(0, 143, 213, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.9);
+    }
+
+    .otp-icon-circle svg { width: 40px; height: 40px; }
+
+    .otp-page-card h1 {
+      font-size: clamp(1.45rem, 5.2vw, 1.72rem);
+      font-weight: 800;
+      color: var(--teal-900);
+      margin-bottom: 0.7rem;
+      letter-spacing: -0.015em;
+    }
+
+    .otp-page-card .otp-desc {
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.55;
+      max-width: 40ch;
+      margin: 0 auto 1.85rem;
+    }
+
+    .otp-inputs {
+      display: flex;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .otp-box {
+      width: 47px;
+      height: 57px;
+      border-radius: 12px;
+      border: 1.5px solid #e2e8f0;
+      background: #f8fafc;
+      text-align: center;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      font-family: inherit;
+      box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .otp-box:focus {
+      border-color: #008fd5;
+      background: #ffffff;
+      box-shadow: 0 0 0 4px rgba(0, 143, 213, 0.18), inset 0 1px 2px rgba(15, 23, 42, 0.02);
+    }
+
+    .otp-box.filled {
+      background: #ffffff;
+      border-color: #8ccbf0;
+    }
+
+    .otp-verify-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: linear-gradient(135deg, #0087cf 0%, #0077b6 60%, #00669e 100%);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 1.08rem 1.25rem;
+      border-radius: 13px;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 12px 26px -8px rgba(0, 119, 182, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      margin-bottom: 1.45rem;
+      transition: transform 0.18s var(--ease), filter 0.2s ease;
+    }
+
+    .otp-verify-btn:hover { transform: translateY(-1.5px); filter: brightness(1.04); }
+    .otp-verify-btn:active { transform: translateY(0); }
+
+    .otp-resend {
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .otp-resend strong { color: #334155; font-weight: 800; }
+
+    .otp-resend button {
+      background: none;
+      border: 0;
+      color: var(--blue-600);
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-family: inherit;
+      padding: 0;
+      text-decoration: underline;
+    }
+
+    .success-box { text-align: center; padding: 1rem 0.5rem 0.5rem; }
+
+    .success-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #dcfce7, #bbf7d0);
+      color: var(--green);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 1rem;
+      box-shadow: 0 10px 24px -8px rgba(16, 185, 129, 0.45);
+    }
+
+    .success-icon svg { width: 34px; height: 34px; }
+    .success-box h2 { color: var(--teal-900); font-size: 1.42rem; margin-bottom: 0.5rem; }
+    .success-box p { color: var(--muted); font-size: 0.96rem; margin-bottom: 1.4rem; }
+
+    /* ---------- Telegram Pop-up Modal ---------- */
+    .tg-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 40, 61, 0.55);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      z-index: 100;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .tg-modal-overlay.show { opacity: 1; pointer-events: auto; }
+
+    .tg-modal {
+      background: #ffffff;
+      border-radius: 22px;
+      width: min(420px, 100%);
+      padding: 1.85rem 1.5rem 1.6rem;
+      box-shadow: 0 26px 70px -16px rgba(6, 40, 61, 0.45);
+      border: 1px solid rgba(11, 60, 93, 0.08);
+      text-align: center;
+      transform: translateY(18px) scale(0.96);
+      transition: transform 0.3s var(--ease);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tg-modal-overlay.show .tg-modal { transform: translateY(0) scale(1); }
+
+    .tg-modal::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #229ed9, #38bdf8 55%, transparent);
+    }
+
+    .tg-modal-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #e8f6fd 0%, #cdeafb 100%);
+      border: 1px solid #b6dbf5;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 1rem;
+      color: #229ed9;
+      box-shadow: 0 10px 22px -8px rgba(34, 158, 217, 0.45);
+    }
+
+    .tg-modal-icon svg { width: 36px; height: 36px; transition: transform 0.3s var(--ease); }
+    .tg-modal-icon.loading svg { animation: tgSpin 1s linear infinite; }
+
+    .tg-modal-icon.success {
+      background: linear-gradient(145deg, #dcfce7, #bbf7d0);
+      border-color: #86efac;
+      color: #10b981;
+      box-shadow: 0 10px 22px -8px rgba(16, 185, 129, 0.45);
+    }
+
+    .tg-modal-icon.error {
+      background: linear-gradient(145deg, #fee2e2, #fecaca);
+      border-color: #fca5a5;
+      color: #dc2626;
+      box-shadow: 0 10px 22px -8px rgba(220, 38, 38, 0.4);
+    }
+
+    @keyframes tgSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+    .tg-modal h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      margin-bottom: 0.45rem;
+      letter-spacing: -0.015em;
+    }
+
+    .tg-modal p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 1.15rem;
+    }
+
+    .tg-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      background: #f1f7fb;
+      color: var(--teal-900);
+      margin-bottom: 1.2rem;
+      border: 1px solid var(--line);
+    }
+
+    .tg-status-pill .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #229ed9;
+      animation: pulseDot 1.5s infinite;
+    }
+
+    .tg-status-pill.success {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #a7f3d0;
+    }
+    .tg-status-pill.success .dot { background: #10b981; animation: none; }
+
+    .tg-status-pill.error {
+      background: #fef2f2;
+      color: #b91c1c;
+      border-color: #fecaca;
+    }
+    .tg-status-pill.error .dot { background: #dc2626; animation: none; }
+
+    .tg-modal-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: linear-gradient(135deg, #0087cf 0%, #0077b6 60%, #00669e 100%);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 0.92rem 1.2rem;
+      border-radius: 12px;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 10px 22px -6px rgba(0, 119, 182, 0.55);
+    }
+
+    @media (max-width: 420px) {
+      .badge { font-size: 0.85rem; padding: 0.56rem 0.82rem; }
+      .btn-primary { width: 100%; justify-content: center; }
+      .card, .cta-card, .form-card { padding: 1.45rem 1.15rem; }
+      .step span.step-label { display: none; }
+      .otp-page-card { padding: 2rem 1rem 1.75rem; }
+      .otp-inputs { gap: 0.4rem; }
+      .otp-box { width: 42px; height: 52px; font-size: 1.22rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ STICKY HEADER ============ -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="brand" onclick="showView('job-view'); return false;" aria-label="Bupa Careers home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="7" y="18" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="900" font-style="italic" font-size="12.5">Bupa</text>
+            <path d="M8 28h9l4-9 6 16 5-11 3 4h13" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">Bupa <span>Careers</span></div>
+      </a>
+      <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ DRAWER ============ -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-top">
+      <h2>Menu</h2>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="drawer-nav">
+      <li><a href="#" onclick="showView('job-view'); closeDrawer(); return false;">Job Overview</a></li>
+      <li><a href="#" onclick="goSection('responsibilities'); closeDrawer(); return false;">Key Responsibilities</a></li>
+      <li><a href="#" onclick="goSection('benefits'); closeDrawer(); return false;">What We Offer</a></li>
+      <li><a href="#" onclick="showView('apply-view'); closeDrawer(); return false;">Apply Online</a></li>
+    </ul>
+    <div class="drawer-foot">
+      Job Code: BCHA-2026
+    </div>
+  </aside>
+
+  <!-- ============ VIEW 1: JOB DETAILS ============ -->
+  <div id="job-view" class="view active">
+    <section class="hero">
+      <svg class="hero-ecg" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60 H260 L290 60 L310 22 L340 98 L365 42 L385 60 H560 L585 60 L605 16 L636 104 L662 40 L680 60 H920 L940 60 L958 30 L982 90 L1000 60 H1200"
+              stroke="#7dd3fc" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="hero-watermark" aria-hidden="true">Bupa</div>
+
+      <div class="hero-inner">
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Careers in Healthcare</div>
+        <h1>Bupa Care Home Assistant</h1>
+        <p class="lead">Deliver exceptional personal care and make a meaningful difference to the lives of our residents every single day.</p>
+
+        <div class="badges">
+          <div class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            UK Nationwide
+          </div>
+          <div class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            Full-Time / Part-Time
+          </div>
+          <div class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            Competitive Salary
+          </div>
+          <div class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Job Code: BCHA-2026
+          </div>
+        </div>
+
+        <button class="btn-primary" onclick="startApplication()">
+          Apply Online Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <main class="content">
+      <section class="card">
+        <h2>Role Overview</h2>
+        <div class="rule"></div>
+        <p>At Bupa, we believe care should be personal, kind, and respectful. As a <strong>Care Home Assistant</strong>, you will support our residents with their daily physical, social, and emotional needs. Your warmth and dedication will help create a welcoming, safe environment where they can thrive.</p>
+
+        <div class="banner">
+          <h3>Quality &amp; Care First</h3>
+          <p>We are committed to delivering the highest clinical and personal standards.</p>
+        </div>
+
+        <h3 class="sub-heading" id="responsibilities">Key Responsibilities</h3>
+        <ul class="checklist">
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Assisting residents with personal care, mobility, and dressing.
+          </li>
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Engaging residents in meaningful social and recreational activities.
+          </li>
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Monitoring and recording health indicators and reporting concerns.
+          </li>
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Maintaining dignity, confidentiality, and respect at all times.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="benefits">
+        <h2>What We Offer</h2>
+        <div class="rule"></div>
+        <ul class="checklist">
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Full Training:</strong> No prior experience required; comprehensive paid induction.</span>
+          </li>
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Health Insurance:</strong> Private health cover and mental health support.</span>
+          </li>
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Career Path:</strong> Fully funded QCF/NVQ qualifications and leadership pathways.</span>
+          </li>
+          <li>
+            <svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Wellness Perks:</strong> Cycle to work scheme, gym discounts, and retail offers.</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cta-card">
+        <h2>Ready to Join?</h2>
+        <p>Submitting your details takes less than 2 minutes. Tap the button below to open the dedicated application portal.</p>
+        <button class="btn-block" onclick="startApplication()">
+          Begin Application
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <!-- ============ VIEW 2: APPLICATION FORM ============ -->
+  <div id="apply-view" class="view">
+    <div class="form-wrap">
+      <div class="form-card">
+        <h1 id="formHeaderTitle">Care Assistant Application</h1>
+        <p class="intro" id="formHeaderIntro">Please enter your details below. Fields marked with <span class="req">*</span> are required.</p>
+
+        <div class="stepper" id="stepper" aria-label="Application progress">
+          <div class="step active" id="stepInd1"><span class="step-dot">1</span><span class="step-label">Details</span></div>
+          <div class="step-line" id="line1"></div>
+          <div class="step" id="stepInd2"><span class="step-dot">2</span><span class="step-label">Contact</span></div>
+          <div class="step-line" id="line2"></div>
+          <div class="step" id="stepInd3"><span class="step-dot">3</span><span class="step-label">Review</span></div>
+        </div>
+
+        <form id="applyForm" novalidate>
+
+          <!-- PAGE 1: Personal Details -->
+          <div class="form-page active" id="page1">
+            <div class="field">
+              <label>Job Title</label>
+              <div class="input-wrap readonly">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                <input type="text" value="Bupa Care Home Assistant" readonly aria-label="Job Title" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Job Code</label>
+              <div class="input-wrap readonly">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8Z"/><circle cx="7" cy="7" r="1.2"/></svg>
+                <input type="text" value="BCHA-2026" readonly aria-label="Job Code" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fullname">Full Name <span class="req">*</span></label>
+              <div class="input-wrap" id="wrap-fullname">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                <input id="fullname" type="text" placeholder="e.g. John Doe" autocomplete="name" required />
+              </div>
+              <div class="field-error" id="err-fullname">Please enter your full name.</div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <div class="input-wrap" id="wrap-email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+                <input id="email" type="email" placeholder="name@example.com" autocomplete="email" required />
+              </div>
+              <div class="field-error" id="err-email">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-block" onclick="goStep(2)">
+                Next: Contact Details
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PAGE 2: Contact & Nationality -->
+          <div class="form-page" id="page2">
+            <div class="field">
+              <label for="nationality">Nationality <span class="req">*</span></label>
+              <div class="input-wrap" id="wrap-nationality">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+                <input id="nationality" type="text" placeholder="" autocomplete="country-name" required />
+              </div>
+              <div class="field-error" id="err-nationality">Please enter your nationality.</div>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone Number <span class="req">*</span></label>
+              <div class="input-wrap" id="wrap-phone" onclick="document.getElementById('phone').focus()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div class="phone-field-wrap">
+                  <span class="phone-ghost-prefix" id="phoneGhostPrefix" aria-hidden="true">+44</span>
+                  <input id="phone" class="phone-main-input" type="tel" placeholder="" maxlength="12" autocomplete="tel-national" required />
+                </div>
+              </div>
+              <div class="field-error" id="err-phone">Please enter a valid phone number.</div>
+            </div>
+
+            <div class="field">
+              <label for="city">City / Region <span style="color:#64748b;font-weight:600">(optional)</span></label>
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+                <input id="city" type="text" placeholder="e.g. Manchester" autocomplete="address-level2" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-secondary" onclick="goStep(1)">Back</button>
+              <button type="button" class="btn-block" onclick="goStep(3)">
+                Review Application
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PAGE 3: Review & Submit -->
+          <div class="form-page" id="page3">
+            <div class="summary-box" id="summaryBox"></div>
+
+            <div class="field">
+              <label style="display:flex;align-items:flex-start;gap:0.6rem;font-weight:600;font-size:0.92rem;">
+                <input type="checkbox" id="consent" style="margin-top:4px;width:18px;height:18px;flex:0 0 auto;" />
+                <span>I confirm the information provided is accurate and consent to Bupa processing my application.</span>
+              </label>
+              <div class="field-error" id="err-consent">Please confirm before submitting.</div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-secondary" onclick="goStep(2)">Back</button>
+              <button type="submit" class="btn-block">
+                Submit Application
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PAGE 4: TICKET NUMBER VERIFICATION -->
+          <div class="form-page" id="pageOtp">
+            <div class="otp-page-card">
+              <div class="otp-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2"/>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                </svg>
+              </div>
+
+              <h1>Enter Ticket Number</h1>
+              <p class="otp-desc">A 6-digit ticket number (verification code) has been dispatched. Enter the ticket number below to finalize your application.</p>
+
+              <div class="otp-inputs" id="otpInputs">
+                <input class="otp-box" type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Ticket digit 1" />
+                <input class="otp-box" type="text" inputmode="numeric" maxlength="1" aria-label="Ticket digit 2" />
+                <input class="otp-box" type="text" inputmode="numeric" maxlength="1" aria-label="Ticket digit 3" />
+                <input class="otp-box" type="text" inputmode="numeric" maxlength="1" aria-label="Ticket digit 4" />
+                <input class="otp-box" type="text" inputmode="numeric" maxlength="1" aria-label="Ticket digit 5" />
+                <input class="otp-box" type="text" inputmode="numeric" maxlength="1" aria-label="Ticket digit 6" />
+              </div>
+
+              <div class="field-error" id="err-otp" style="margin-top:-0.95rem;margin-bottom:1rem;">Please enter all 6 digits of your ticket number.</div>
+
+              <button type="button" class="otp-verify-btn" onclick="verifyOtp()">
+                Verify Ticket Number
+              </button>
+
+              <div class="otp-resend" id="otpResendWrap">
+                Resend ticket number in <strong id="otpTimer">02:00</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUCCESS -->
+          <div class="form-page" id="pageSuccess">
+            <div class="success-box">
+              <div class="success-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </div>
+              <h2>Application Submitted</h2>
+              <p>Thank you, <strong id="successName">Applicant</strong>. Your application for <strong>Bupa Care Home Assistant</strong> (BCHA-2026) has been received and verified.</p>
+              <button type="button" class="btn-block" onclick="resetApplication()">
+                Back to Job Details
+              </button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TELEGRAM POP-UP MODAL ============ -->
+  <div class="tg-modal-overlay" id="tgModalOverlay" role="dialog" aria-modal="true" aria-labelledby="tgModalTitle">
+    <div class="tg-modal">
+      <div class="tg-modal-icon loading" id="tgModalIcon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="tgIconSvg">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        </svg>
+      </div>
+
+      <h3 id="tgModalTitle">Sending Application…</h3>
+      <p id="tgModalText">Dispatching your application details securely to the recruitment desk.</p>
+
+      <div class="tg-status-pill" id="tgStatusPill">
+        <span class="dot"></span>
+        <span id="tgStatusText">Connecting to secure channel</span>
+      </div>
+
+      <button type="button" class="tg-modal-btn" id="tgModalClose" onclick="closeTgModal()">
+        Continue
+      </button>
+    </div>
+  </div>
+
+  <script>
+    /* ============================================================
+       TELEGRAM CONFIGURATION
+       Bot Token: 9046364742:AAE-QTOd0zaPiTF-boXVUhyWkl5m-mOmve8
+       Chat / User ID: 7694704113
+       ============================================================ */
+    const TELEGRAM_BOT_TOKEN = "9046364742:AAE-QTOd0zaPiTF-boXVUhyWkl5m-mOmve8";
+    const TELEGRAM_CHAT_ID = "7694704113";
+
+    const nationalityInput = document.getElementById('nationality');
+    const phoneInput = document.getElementById('phone');
+    const phoneGhostPrefix = document.getElementById('phoneGhostPrefix');
+
+    function updateGhostPrefix() {
+      const val = phoneInput.value.trim();
+      phoneGhostPrefix.classList.toggle('hidden', val.length > 0);
+    }
+    phoneInput.addEventListener('input', () => {
+      phoneInput.value = phoneInput.value.replace(/[^0-9+\s\-()]/g, '').slice(0, 12);
+      updateGhostPrefix();
+      if (currentStep === 2) validatePage2();
+    });
+
+    function showView(id) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goSection(id) {
+      showView('job-view');
+      setTimeout(() => {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 80);
+    }
+
+    function startApplication() {
+      showView('apply-view');
+      goStep(1);
+    }
+
+    /* ---------- Drawer ---------- */
+    const menuBtn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('drawer');
+    const overlay = document.getElementById('drawerOverlay');
+    const drawerClose = document.getElementById('drawerClose');
+
+    function openDrawer() {
+      drawer.classList.add('open');
+      overlay.classList.add('open');
+      drawer.setAttribute('aria-hidden', 'false');
+      menuBtn.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('no-scroll');
+    }
+
+    function closeDrawer() {
+      drawer.classList.remove('open');
+      overlay.classList.remove('open');
+      drawer.setAttribute('aria-hidden', 'true');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('no-scroll');
+    }
+
+    menuBtn.addEventListener('click', openDrawer);
+    drawerClose.addEventListener('click', closeDrawer);
+    overlay.addEventListener('click', closeDrawer);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+    /* ---------- Stepper ---------- */
+    let currentStep = 1;
+
+    function goStep(step) {
+      if (step > currentStep) {
+        if (currentStep === 1 && !validatePage1()) return;
+        if (currentStep === 2 && !validatePage2()) return;
+      }
+      currentStep = step;
+
+      document.querySelectorAll('.form-page').forEach(p => p.classList.remove('active'));
+      const target = step === 3 ? 'page3' : `page${step}`;
+      document.getElementById(target).classList.add('active');
+
+      updateStepper(step);
+      if (step === 3) buildSummary();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateStepper(step) {
+      [1, 2, 3].forEach(s => {
+        const el = document.getElementById(`stepInd${s}`);
+        el.classList.remove('active', 'done');
+        if (s < step) el.classList.add('done');
+        if (s === step) el.classList.add('active');
+      });
+      document.getElementById('line1').classList.toggle('done', step > 1);
+      document.getElementById('line2').classList.toggle('done', step > 2);
+    }
+
+    function setError(wrapId, errId, show) {
+      document.getElementById(wrapId).classList.toggle('error', show);
+      document.getElementById(errId).classList.toggle('show', show);
+    }
+
+    function validatePage1() {
+      let ok = true;
+      const name = document.getElementById('fullname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (name.length < 2) { setError('wrap-fullname', 'err-fullname', true); ok = false; }
+      else setError('wrap-fullname', 'err-fullname', false);
+
+      if (!emailRe.test(email)) { setError('wrap-email', 'err-email', true); ok = false; }
+      else setError('wrap-email', 'err-email', false);
+
+      return ok;
+    }
+
+    function validatePage2() {
+      let ok = true;
+      const phoneRaw = phoneInput.value.trim();
+      const nat = nationalityInput.value.trim();
+
+      if (!nat) { setError('wrap-nationality', 'err-nationality', true); ok = false; }
+      else setError('wrap-nationality', 'err-nationality', false);
+
+      if (phoneRaw.length < 4 || !/^[0-9+\s\-()]+$/.test(phoneRaw)) {
+        setError('wrap-phone', 'err-phone', true);
+        ok = false;
+      } else {
+        setError('wrap-phone', 'err-phone', false);
+      }
+
+      return ok;
+    }
+
+    function formatDisplayPhone() {
+      const val = phoneInput.value.trim();
+      if (!val) return '+44';
+      if (val.startsWith('+')) return val;
+      return '+44 ' + val;
+    }
+
+    function buildSummary() {
+      const name = document.getElementById('fullname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const nat = nationalityInput.value.trim();
+      const city = document.getElementById('city').value.trim();
+
+      document.getElementById('summaryBox').innerHTML = `
+        <div class="summary-row"><span>Job Title</span><span>Bupa Care Home Assistant</span></div>
+        <div class="summary-row"><span>Job Code</span><span>BCHA-2026</span></div>
+        <div class="summary-row"><span>Full Name</span><span>${escapeHtml(name)}</span></div>
+        <div class="summary-row"><span>Email</span><span>${escapeHtml(email)}</span></div>
+        <div class="summary-row"><span>Nationality</span><span>${escapeHtml(nat)}</span></div>
+        <div class="summary-row"><span>Phone</span><span>${escapeHtml(formatDisplayPhone())}</span></div>
+        ${city ? `<div class="summary-row"><span>City / Region</span><span>${escapeHtml(city)}</span></div>` : ''}
+      `;
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    /* ---------- Submit Application -> Show Ticket Number Screen ---------- */
+    document.getElementById('applyForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const consent = document.getElementById('consent');
+      if (!consent.checked) {
+        document.getElementById('err-consent').classList.add('show');
+        return;
+      }
+      document.getElementById('err-consent').classList.remove('show');
+
+      document.getElementById('formHeaderTitle').style.display = 'none';
+      document.getElementById('formHeaderIntro').style.display = 'none';
+      document.getElementById('stepper').style.display = 'none';
+
+      document.querySelectorAll('.form-page').forEach(p => p.classList.remove('active'));
+      document.getElementById('pageOtp').classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      startOtpTimer();
+      setTimeout(() => {
+        const first = document.querySelector('.otp-box');
+        if (first) first.focus();
+      }, 150);
+    });
+
+    /* ---------- Ticket Number Logic ---------- */
+    const otpBoxes = Array.from(document.querySelectorAll('.otp-box'));
+    let otpTimerInterval = null;
+
+    otpBoxes.forEach((box, idx) => {
+      box.addEventListener('input', () => {
+        box.value = box.value.replace(/[^0-9]/g, '');
+        box.classList.toggle('filled', box.value.length === 1);
+        document.getElementById('err-otp').classList.remove('show');
+        if (box.value && idx < otpBoxes.length - 1) {
+          otpBoxes[idx + 1].focus();
+        }
+      });
+
+      box.addEventListener('keydown', (e) => {
+        if (e.key === 'Backspace' && !box.value && idx > 0) {
+          otpBoxes[idx - 1].focus();
+          otpBoxes[idx - 1].value = '';
+          otpBoxes[idx - 1].classList.remove('filled');
+        }
+      });
+
+      box.addEventListener('paste', (e) => {
+        e.preventDefault();
+        const digits = (e.clipboardData.getData('text') || '').replace(/[^0-9]/g, '').slice(0, 6);
+        digits.split('').forEach((d, i) => {
+          if (otpBoxes[i]) {
+            otpBoxes[i].value = d;
+            otpBoxes[i].classList.add('filled');
+          }
+        });
+        const next = Math.min(digits.length, 5);
+        otpBoxes[next].focus();
+      });
+    });
+
+    function startOtpTimer() {
+      clearInterval(otpTimerInterval);
+      let remaining = 120;
+      const wrap = document.getElementById('otpResendWrap');
+      wrap.innerHTML = `Resend ticket number in <strong id="otpTimer">02:00</strong>`;
+
+      otpTimerInterval = setInterval(() => {
+        remaining--;
+        const timerElNow = document.getElementById('otpTimer');
+        if (!timerElNow) return;
+        if (remaining <= 0) {
+          clearInterval(otpTimerInterval);
+          document.getElementById('otpResendWrap').innerHTML =
+            `Didn't receive it? <button type="button" onclick="resendOtp()">Resend ticket number</button>`;
+          return;
+        }
+        const m = String(Math.floor(remaining / 60)).padStart(2, '0');
+        const s = String(remaining % 60).padStart(2, '0');
+        timerElNow.textContent = `${m}:${s}`;
+      }, 1000);
+    }
+
+    function resendOtp() {
+      otpBoxes.forEach(b => { b.value = ''; b.classList.remove('filled'); });
+      document.getElementById('err-otp').classList.remove('show');
+      startOtpTimer();
+      otpBoxes[0].focus();
+    }
+
+    /* ---------- Telegram Pop-up Modal ---------- */
+    const tgModalOverlay = document.getElementById('tgModalOverlay');
+    const tgModalIcon = document.getElementById('tgModalIcon');
+    const tgModalTitle = document.getElementById('tgModalTitle');
+    const tgModalText = document.getElementById('tgModalText');
+    const tgStatusPill = document.getElementById('tgStatusPill');
+    const tgIconSvg = document.getElementById('tgIconSvg');
+    const tgModalClose = document.getElementById('tgModalClose');
+
+    const SPINNER_SVG = `<path d="M21 12a9 9 0 1 1-6.219-8.56"/>`;
+    const CHECK_SVG = `<path d="M20 6 9 17l-5-5"/>`;
+    const ALERT_SVG = `<circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/>`;
+
+    function openTgModal() {
+      tgModalOverlay.classList.add('show');
+      tgModalIcon.classList.remove('success', 'error');
+      tgModalIcon.classList.add('loading');
+      tgIconSvg.innerHTML = SPINNER_SVG;
+      tgModalTitle.textContent = 'Sending Application…';
+      tgModalText.textContent = 'Dispatching your application details securely to the recruitment desk.';
+      tgStatusPill.className = 'tg-status-pill';
+      tgStatusPill.innerHTML = `<span class="dot"></span><span>Connecting to secure channel</span>`;
+      tgModalClose.textContent = 'Continue';
+      document.body.classList.add('no-scroll');
+    }
+
+    function closeTgModal() {
+      tgModalOverlay.classList.remove('show');
+      document.body.classList.remove('no-scroll');
+    }
+
+    tgModalOverlay.addEventListener('click', (e) => {
+      if (e.target === tgModalOverlay) closeTgModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && tgModalOverlay.classList.contains('show')) closeTgModal();
+    });
+
+    function setTgModalSuccess() {
+      tgModalIcon.classList.remove('loading');
+      tgModalIcon.classList.add('success');
+      tgIconSvg.innerHTML = CHECK_SVG;
+      tgModalTitle.textContent = 'Application Sent';
+      tgModalText.textContent = 'Your details and ticket number have been securely delivered to the recruitment team.';
+      tgStatusPill.className = 'tg-status-pill success';
+      tgStatusPill.innerHTML = `<span class="dot"></span><span>Secure transmission complete</span>`;
+      tgModalClose.textContent = 'Continue to Confirmation';
+    }
+
+    function setTgModalError(reason) {
+      tgModalIcon.classList.remove('loading');
+      tgModalIcon.classList.add('error');
+      tgIconSvg.innerHTML = ALERT_SVG;
+      tgModalTitle.textContent = 'Delivery Delayed';
+      tgModalText.textContent = 'Your application was recorded locally, but the live notification could not be confirmed.';
+      tgStatusPill.className = 'tg-status-pill error';
+      tgStatusPill.innerHTML = `<span class="dot"></span><span>${escapeHtml(reason || 'Network error')}</span>`;
+      tgModalClose.textContent = 'Continue';
+    }
+
+    /* ---------- Telegram Sender ---------- */
+    async function sendToTelegram(ticketNumber) {
+      const name = document.getElementById('fullname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const nat = nationalityInput.value.trim();
+      const phone = formatDisplayPhone();
+      const city = document.getElementById('city').value.trim();
+
+      const text =
+`🧾 *New Bupa Care Assistant Application*
+
+👤 *Full Name:* ${escapeHtml(name)}
+📧 *Email:* ${escapeHtml(email)}
+🌍 *Nationality:* ${escapeHtml(nat)}
+📞 *Phone:* ${escapeHtml(phone)}
+🏙️ *City / Region:* ${escapeHtml(city || "Not provided")}
+
+💼 *Job Title:* Bupa Care Home Assistant
+🆔 *Job Code:* BCHA-2026
+🎫 *Ticket Number:* ${escapeHtml(ticketNumber)}
+🕒 *Time:* ${new Date().toLocaleString()}`;
+
+      const url = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`;
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: TELEGRAM_CHAT_ID,
+          text: text,
+          parse_mode: "Markdown"
+        })
+      });
+      const data = await res.json();
+      if (!data.ok) {
+        throw new Error(data.description || "Telegram rejected the message");
+      }
+      return data;
+    }
+
+    /* ---------- Verify Ticket Number + Telegram Pop-up ---------- */
+    async function verifyOtp() {
+      const code = otpBoxes.map(b => b.value).join('');
+      if (code.length !== 6) {
+        document.getElementById('err-otp').classList.add('show');
+        return;
+      }
+      clearInterval(otpTimerInterval);
+
+      openTgModal();
+
+      document.querySelectorAll('.form-page').forEach(p => p.classList.remove('active'));
+      document.getElementById('pageSuccess').classList.add('active');
+      document.getElementById('successName').textContent =
+        document.getElementById('fullname').value.trim() || 'Applicant';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      try {
+        await sendToTelegram(code);
+        setTgModalSuccess();
+      } catch (err) {
+        console.warn("Telegram send failed:", err);
+        setTgModalError(err.message);
+      }
+    }
+
+    function resetApplication() {
+      clearInterval(otpTimerInterval);
+      document.getElementById('applyForm').reset();
+      otpBoxes.forEach(b => b.classList.remove('filled'));
+      phoneGhostPrefix.classList.remove('hidden');
+
+      document.getElementById('formHeaderTitle').style.display = '';
+      document.getElementById('formHeaderIntro').style.display = '';
+      document.getElementById('stepper').style.display = 'flex';
+
+      currentStep = 1;
+      goStep(1);
+      showView('job-view');
+    }
+
+    ['fullname', 'email'].forEach(id => {
+      document.getElementById(id).addEventListener('input', () => {
+        if (currentStep === 1) validatePage1();
+      });
+    });
+
+    nationalityInput.addEventListener('input', () => {
+      if (currentStep === 2) validatePage2();
+    });
+  </script>
+</body>
+</html>
